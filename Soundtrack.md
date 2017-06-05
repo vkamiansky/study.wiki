@@ -26,6 +26,24 @@ Ariana Grande - You'll Never Know
 
 The Killers - Here With Me
 
+Nora En Pure - Come With Me
+
+Mario Biondi - This Is What You Are
+
+Kiesza - Hideaway
+
+Snoop Dogg - Sensual Seduction
+
+Slipknot - Psychosocial
+
+Fatboy Slim - Praise You
+
+Gaelle - Give It Back
+
+Prodigy - Out Of Space
+
+
+
 
 
 
