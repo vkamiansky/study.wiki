@@ -1,3 +1,7 @@
+Алиса - Экспериментатор
+
+King Crimson - Sleepless
+
 Rusko - Woo Boost
 
 Avener - Fade Out Lines
@@ -45,6 +49,17 @@ Gaelle - Give It Back
 Prodigy - Out Of Space
 
 Chris Brown - Strip
+
+Nelly Furtado - Do It
+
+Whitesnake - Love Will Set You Free
+
+Rihanna - Kiss It Better
+
+Алиса - Перекрёсток
+
+The Doors - Riders On The Storm
+
 
 
 
