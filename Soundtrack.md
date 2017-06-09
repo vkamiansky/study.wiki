@@ -10,6 +10,8 @@ Winston Surfshirt - Be About You
 
 The xx - On Hold
 
+Hailee Steinfeld - Starving
+
 Amy Pieterse - Open
 
 Eric Clapton - Pilgrim
