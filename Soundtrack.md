@@ -16,6 +16,8 @@ Amy Pieterse - Open
 
 Eric Clapton - Pilgrim
 
+Maroon 5 - I Don't Wanna Know
+
 Pharell Williams - Frontin'
 
 Alicia Keys - Unthinkable
