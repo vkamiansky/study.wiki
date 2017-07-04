@@ -7,4 +7,4 @@
 
 Чтение по теме:
 
-* Jason Cohen "Best Kept Secrets of Peer Code Review: Modern Approach. Practical Advice." ISBN 978-1599160672
+* [Jason Cohen "Best Kept Secrets of Peer Code Review: Modern Approach. Practical Advice."](https://smartbear.com/smartbear/media/pdfs/best-kept-secrets-of-peer-code-review.pdf)
