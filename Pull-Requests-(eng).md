@@ -1,4 +1,4 @@
-_ Pull requests theory as originally developed
+_Pull requests theory as originally developed_
 
 ### Naming Pull Requests
 
