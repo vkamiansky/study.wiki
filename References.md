@@ -4,3 +4,4 @@
 - Паттерны архитектуры: микросервисные архитектуры с примерами на Java. см. [Microservices Patterns by Chris Richardson](https://www.manning.com/books/microservices-patterns), см. также сайт Криса Ричардсона, посвящённый [паттернам микросервисной архитектуры](https://microservices.io/patterns/microservices).
 - Статья Нила Форда "отстой или рулит" о тезисе и антитезисе в IT [Suck/rock dichotomy by Neal Ford](http://nealford.com/memeagora/2009/08/05/suck-rock-dichotomy.html)
 - Антипаттерн "большой ком грязи" в изложении Брайана Фута и Джозефа Йодера [Big Ball of Mud by Brian Foote & Joseph Yoder](http://www.laputan.org/mud/)
+- Цикл хайпа по версии фирмы Gartner [статья в Википедии](https://en.wikipedia.org/wiki/Hype_cycle)
