@@ -8,3 +8,4 @@
 - [Обратный ход Конвея](https://www.thoughtworks.com/radar/techniques/inverse-conway-maneuver) (см. эффект Мелвина Конвея [статья в Википедии](https://en.wikipedia.org/wiki/Conway%27s_law)) 
 - Continious Delivery [site](https://continuousdelivery.com) by Jez Humble
 - [State of DevOps Report](https://puppet.com/resources/whitepaper/state-of-devops-report) from puppet.com
+- Управление переходными процессами см. [Managing Transitions by William Bridges](https://wmbridges.com/books/)
