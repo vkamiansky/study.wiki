@@ -6,3 +6,4 @@
 - Антипаттерн "большой ком грязи" в изложении Брайана Фута и Джозефа Йодера [Big Ball of Mud by Brian Foote & Joseph Yoder](http://www.laputan.org/mud/)
 - Цикл хайпа по версии фирмы Gartner [статья в Википедии](https://en.wikipedia.org/wiki/Hype_cycle)
 - [Обратный ход Конвея](https://www.thoughtworks.com/radar/techniques/inverse-conway-maneuver) (см. эффект Мелвина Конвея [статья в Википедии](https://en.wikipedia.org/wiki/Conway%27s_law)) 
+- Continious Delivery [site](https://continuousdelivery.com) by Jez Humble
