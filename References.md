@@ -5,3 +5,4 @@
 - Статья Нила Форда "отстой или рулит" о тезисе и антитезисе в IT [Suck/rock dichotomy by Neal Ford](http://nealford.com/memeagora/2009/08/05/suck-rock-dichotomy.html)
 - Антипаттерн "большой ком грязи" в изложении Брайана Фута и Джозефа Йодера [Big Ball of Mud by Brian Foote & Joseph Yoder](http://www.laputan.org/mud/)
 - Цикл хайпа по версии фирмы Gartner [статья в Википедии](https://en.wikipedia.org/wiki/Hype_cycle)
+- [Обратный ход Конвея](https://www.thoughtworks.com/radar/techniques/inverse-conway-maneuver) (см. эффект Мелвина Конвея [статья в Википедии](https://en.wikipedia.org/wiki/Conway%27s_law)) 
