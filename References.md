@@ -1,5 +1,6 @@
 Список литературы:
 
+- Архитектурные схемы в формате 4+1 [Architectural Blueprints—The “4+1” View Model of Software Architecture by Philippe Kruchten](https://www.cs.ubc.ca/~gregor/teaching/papers/4+1view-architecture.pdf)
 - Масштабируемость на уровне структур, генерирующих программные решения см. [The Art of Scalability: Scalable Web Architecture, Processes, and Organizations for the Modern Enterprise by Martin L. Abbott & Michael T. Fisher](http://theartofscalability.com)
 - Паттерны архитектуры: микросервисные архитектуры с примерами на Java. см. [Microservices Patterns by Chris Richardson](https://www.manning.com/books/microservices-patterns), см. также сайт Криса Ричардсона, посвящённый [паттернам микросервисной архитектуры](https://microservices.io/patterns/microservices).
 - Статья Нила Форда "отстой или круто" о тезисе и антитезисе в IT [Suck/rock dichotomy by Neal Ford](http://nealford.com/memeagora/2009/08/05/suck-rock-dichotomy.html)
