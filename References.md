@@ -10,3 +10,4 @@
 - Continious Delivery [site](https://continuousdelivery.com) by Jez Humble
 - [State of DevOps Report](https://puppet.com/resources/whitepaper/state-of-devops-report) from puppet.com
 - Управление переходными процессами см. [Managing Transitions by William Bridges](https://wmbridges.com/books/)
+- Принципы ООП проектирования в изложении Роберта Мартина см. [The Principles of OOD by Robert C. Martin](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod)
