@@ -11,3 +11,4 @@
 - [State of DevOps Report](https://puppet.com/resources/whitepaper/state-of-devops-report) from puppet.com
 - Управление переходными процессами см. [Managing Transitions by William Bridges](https://wmbridges.com/books/)
 - Принципы ООП проектирования в изложении Роберта Мартина см. [The Principles of OOD by Robert C. Martin](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod)
+- Наработки института программной инженерии при университете Карнеги-Меллон в области DevOps см. [Shane Ficorilli of Software Engineering Institute | Carnegie Mellon University on Complete DevOps Pipeline](https://www.youtube.com/watch?v=Hoctep7hvzg) + [GitHub страница DevOps инфраструктуры Microcosm, построенной на свободных технологиях](https://github.com/sls-all/devops-microcosm)
