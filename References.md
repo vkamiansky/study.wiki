@@ -15,3 +15,4 @@
 - Книги в [списке Джордана Петерсона](https://jordanbpeterson.com/great-books/). Рекомендуются к прочтению для понимания западного мировоззрения.
 - Эпистемология по Пиаже [в аннотации со ссылками на источники](https://www.instructionaldesign.org/theories/genetic-epistemology/)
 - Как разработать API? Статья от Дженнифер Риггинс + подтверждение тезиса о направлении разработки. [How To Design Great APIs With API-First Design by Jennifer Riggins](https://www.programmableweb.com/news/how-to-design-great-apis-api-first-design-and-raml/how-to/2015/07/10)
+- Семантическое версионирование см. [спецификацию](https://semver.org) стандарта.
