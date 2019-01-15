@@ -17,3 +17,5 @@
 - Как разработать API? Статья от Дженнифер Риггинс + подтверждение тезиса о направлении разработки. [How To Design Great APIs With API-First Design by Jennifer Riggins](https://www.programmableweb.com/news/how-to-design-great-apis-api-first-design-and-raml/how-to/2015/07/10)
 - Семантическое версионирование см. [спецификацию](https://semver.org) стандарта
 - OpenAPI стандарт для RESTful API см. [спецификацию](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.2.md) стандарта
+- Идеология REST API в исполнении Роя Филдинга см. [Why REST API's must be hypertext-driven by Roy T. Fielding](http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven)
+- Стадии внедрения REST по Леонарду Ричардсону см. [Richardson Maturity Model by Martin Fowler](https://martinfowler.com/articles/richardsonMaturityModel.html)
